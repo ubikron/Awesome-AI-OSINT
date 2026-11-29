@@ -113,6 +113,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [GeoSpy](https://geospy.ai/)  
 [Picarta](https://picarta.ai/)  
 [FindLocation](https://findpiclocation.com/)  
+[Wherepix](https://wherepix.app/)  
 [GEOGPT Free](https://www.yeschat.ai/gpts-9t55QZdKjT7-GeoGPT)  
 [GeoFinder](https://geofinderai.com/)  
 [EarthKit](https://earthkit.app/)
