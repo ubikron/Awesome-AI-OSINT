@@ -81,6 +81,8 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 
 ## MCP servers
 
+[ARIN RDAP IP and Org Lookup MCP](https://github.com/theluckystrike/arin-rdap-ip-org-lookup-mcp)  
+
 [OSINT Tools MCP Server](https://github.com/frishtik/osint-tools-mcp-server)
 
 -----------
