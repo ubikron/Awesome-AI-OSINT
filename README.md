@@ -186,6 +186,8 @@ Ubikron not only replaces a bunch of browser extensions for analysing browser hi
 [Cyclect: Ultimate AI OSINT Search Engine](https://cylect.io/) - online  
 [Research Pilot v2.5](https://digitaldigging.org/research/) - online  
 
+[Proofile](https://proofile.ai/diligence) - AI-assisted public-records and social OSINT due diligence dossier tool (free live preview, one-time unlock, no subscription)  
+
 ### Command line/self hosted tools
 
 [OSINTGPT](https://github.com/estebanpdl/osintgpt)  
