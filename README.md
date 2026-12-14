@@ -81,7 +81,8 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 
 ## MCP servers
 
-[OSINT Tools MCP Server](https://github.com/frishtik/osint-tools-mcp-server)
+[OSINT Tools MCP Server](https://github.com/frishtik/osint-tools-mcp-server)  
+[Awesome OSINT MCP Servers](https://github.com/soxoj/awesome-osint-mcp-servers)  
 
 -----------
 
