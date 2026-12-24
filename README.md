@@ -89,6 +89,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [BrandShield MCP Server](https://github.com/zColdWater/brandshield-cli) — Free read-only Streamable-HTTP MCP server & MIT CLI for 78+ TLD DNS/RDAP, 28-variant typosquatting, USPTO trademark, and developer/social handle OSINT
 [OmniForge Launch Audit MCP](https://github.com/zColdWater/mcp-launch-audit) — Read-only MIT MCP server for passive web surface, SPF/DKIM/DMARC/DNSBL email DNS, direct IANA RDAP domain, and USPTO trademark OSINT checks.
 [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) — Read-only MIT local MCP server (`npx -y @sophon-llc/sophon-mcp`) for offline PDF redaction-leak and metadata provenance inspection (unstripped text under black boxes, uncompressed metadata, incremental-save history).
+[NetAPI MCP](https://github.com/coderockers/netapi-mcp) - Hosted read-only MCP server for domain and IP research: live abuse listing with first and last seen dates, popularity rank, new registrations by keyword, registrar and TLD abuse rates, and DNS provider market share (`https://mcp.netapi.com/mcp/public`, 10 tools without a key).
 
 -----------
 
