@@ -42,7 +42,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 ### Claude
 
 [Claude AI for OSINT: What It Does & Where It Fits](https://www.linkedin.com/pulse/claude-ai-osint-what-does-where-fits-toddington-international-yd6yc)
-
+[OpenRegistry — 27 national company registries via MCP](https://openregistry.sophymarine.com)  
 
 ### AI comparisons
 
@@ -81,9 +81,13 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 
 ## MCP servers
 
-- [Insomnia Security MCP (CQR Cybersecurity LLC)](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - 159 native cybersecurity, multi-language SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration & Outbound Internal Network Tunnel v4.0 MCP tools (`https://mcp.insom.ai/mcp`, 50 free credits).
-
+[Insomnia Security MCP (CQR Cybersecurity LLC)](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - 159 native cybersecurity, multi-language SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration & Outbound Internal Network Tunnel v4.0 MCP tools (`https://mcp.insom.ai/mcp`, 50 free credits).
+[Arcmira: YouTube Transcript Search](https://arcmira.com/) - YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. Free tier and paid plans; [setup and API docs](https://arcmira.com/docs/mcp-server).
 [OSINT Tools MCP Server](https://github.com/frishtik/osint-tools-mcp-server)
+[OSINT Tools MCP Server](https://github.com/frishtik/osint-tools-mcp-server)  
+[Awesome OSINT MCP Servers](https://github.com/soxoj/awesome-osint-mcp-servers)  
+[BrandShield MCP Server](https://github.com/zColdWater/brandshield-cli) — Free read-only Streamable-HTTP MCP server & MIT CLI for 78+ TLD DNS/RDAP, 28-variant typosquatting, USPTO trademark, and developer/social handle OSINT
+[OmniForge Launch Audit MCP](https://github.com/zColdWater/mcp-launch-audit) — Read-only MIT MCP server for passive web surface, SPF/DKIM/DMARC/DNSBL email DNS, direct IANA RDAP domain, and USPTO trademark OSINT checks.
 
 -----------
 
@@ -115,6 +119,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [GeoSpy](https://geospy.ai/)  
 [Picarta](https://picarta.ai/)  
 [FindLocation](https://findpiclocation.com/)  
+[Wherepix](https://wherepix.app/)  
 [GEOGPT Free](https://www.yeschat.ai/gpts-9t55QZdKjT7-GeoGPT)  
 [GeoFinder](https://geofinderai.com/)  
 [EarthKit](https://earthkit.app/)
@@ -140,6 +145,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [ChatGPT based ethnicity guessr](https://chatgpt.com/g/g-ckfCaNtJt-ethnicity-guesser)  
 [Ethnicity Analysis](https://justbuildthings.com/ai-image-analysis/ethnicity-analysis)  
 [Galaxy AI Face Analyzer](https://image.galaxy.ai/ai-face-analyzer)  
+[Face2social AI Reverse Face Search for Social Media](https://face2social.com/)  
 
 
 ### Subdomain enumeration/search
@@ -153,6 +159,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 ### Username search
 
 [Aliens eye](https://github.com/arxhr007/Aliens_eye)  
+[FootprintIQ](https://footprintiq.app/username-search) - username, email, phone or photo across 400+ public sources, each result scored 0–100 for confidence, with an AI analyst that summarises the findings; free scan, no sign-up  
 
 
 ### Google Dorks AI tools
@@ -174,6 +181,9 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [AI Detector](https://aidetector.com/)  
 [Sensity.ai tool](https://sensity.ai/)    
 [DeepWare](https://deepware.ai/)  
+[wedetect.ai](https://wedetect.ai/ai-or-not) - free, no-login AI image detector; probability, not a yes/no; image deleted after analysis  
+[isthisaigenerated.app](https://isthisaigenerated.app/site/ai-image-detector/) - free browser-based image, sampled-video, text and document checker; every result is a warning signal with published limits, not proof of origin    
+[CheckThatPhoto](https://checkthatphoto.com/)
 
 
 ### Multitask AI Tools 
@@ -187,10 +197,14 @@ Ubikron not only replaces a bunch of browser extensions for analysing browser hi
 [Taranis AI](https://github.com/taranis-ai/taranis-ai) - self-hosted  
 [Cyclect: Ultimate AI OSINT Search Engine](https://cylect.io/) - online  
 [Research Pilot v2.5](https://digitaldigging.org/research/) - online  
+[Drevon](https://www.drevon.dev) - macOS app  
+[UserSearch.com](https://usersearch.com/) - hosted OSINT platform with AI-assisted analysis, username/email/phone research, cases and reports; limited free searches and paid premium data.
+[Proofile](https://proofile.ai/diligence) - AI-assisted public-records and social OSINT due diligence dossier tool (free live preview, one-time unlock, no subscription)  
 
 ### Command line/self hosted tools
 
 [OSINTGPT](https://github.com/estebanpdl/osintgpt)  
+[Jev Social](https://github.com/socai-io/jev-social) - Read-only social research agent where Jev selects bounded Instagram, TikTok, and LinkedIn operations, the local `socai CLI` executes them in the user's Chrome, and source-linked evidence becomes cited reports.
 [Robin:AI-Powered Dark Web OSINT Tool](https://github.com/apurvsinghgautam/robin)  
 [Perplexity Sonar OSINT Assistant](https://github.com/AXRoux/OSINT-Assistant)  
 [DarkGPT](https://github.com/binaco/DarkGPT)  
@@ -223,3 +237,15 @@ Don't miss our updates!
 [YouTube](https://www.youtube.com/watch?v=inLkAmcAgjw)  
 
 
+
+
+## Public Data APIs (Apify)
+
+- [Company Social Profile Finder](https://apify.com/publicrecords/company-social-profile-finder) - Company domain or name to its LinkedIn, X, YouTube, Instagram and Facebook links, with confidence scores (Apify Actor, API + MCP).
+- [Google Ads Transparency Scraper](https://apify.com/publicrecords/google-ads-transparency-scraper) - Google ads a competitor runs, from the Ads Transparency Center, with first and last shown dates (Apify Actor, API + MCP).
+- [City Council Meetings Scraper (Legistar)](https://apify.com/publicrecords/legistar-meetings-scraper) - City council meetings, agenda items and documents for any Legistar city (Apify Actor, API + MCP).
+- [USAspending Awards Scraper](https://apify.com/publicrecords/usaspending-awards-scraper) - US federal contract and grant awards by agency, recipient, NAICS and period (Apify Actor, API + MCP).
+- [EU TED Tenders Scraper](https://apify.com/publicrecords/eu-ted-notices-scraper) - EU procurement notices from TED: buyer, CPV, value, deadline, link (Apify Actor, API + MCP).
+- [UK Tenders Scraper](https://apify.com/publicrecords/uk-find-a-tender-scraper) - UK government tenders from Find a Tender and Contracts Finder: buyer, value, deadline (Apify Actor, API + MCP).
+- [Federal Contracts Feed (SAM.gov + Grants.gov)](https://apify.com/publicrecords/govcon-opportunity-feed) - New US federal contract and grant notices from SAM.gov and Grants.gov in one feed (Apify Actor, API + MCP).
+- [Grants.gov Scraper](https://apify.com/publicrecords/grants-gov-scraper) - Open US federal grants: agency, deadline, eligibility and source link (Apify Actor, API + MCP).
