@@ -184,6 +184,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [DeepWare](https://deepware.ai/)  
 [wedetect.ai](https://wedetect.ai/ai-or-not) - free, no-login AI image detector; probability, not a yes/no; image deleted after analysis  
 [isthisaigenerated.app](https://isthisaigenerated.app/site/ai-image-detector/) - free browser-based image, sampled-video, text and document checker; every result is a warning signal with published limits, not proof of origin    
+[Fileverity](https://fileverity.com/) - detects AI-generated or edited photos (with a heat map), AI-written text in 7 languages and cloned voices, and checks documents for forgery; the first text or image check works without an account  
 [CheckThatPhoto](https://checkthatphoto.com/)
 
 
