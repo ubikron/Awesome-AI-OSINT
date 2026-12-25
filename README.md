@@ -64,6 +64,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 
 
 [Claude OSINT Investigator: Claude code template](https://github.com/danielrosehill/Claude-OSINT-Investigator)
+[Local Gov Audit Kit](https://github.com/TaxDollarWatch/local-gov-audit-kit) - MIT-licensed playbook, templates, and AI agent skills (source verification, reproducible data analysis, public-records entity cross-checks) for auditing local government spending.  
 
 
 ### OpenClaw
