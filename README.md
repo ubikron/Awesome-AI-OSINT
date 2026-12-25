@@ -216,6 +216,7 @@ Ubikron not only replaces a bunch of browser extensions for analysing browser hi
 [ArkhamMirror](https://github.com/1n3202/ArkhamMirror) 
 [GeoSentinel 2.0](https://github.com/acuestamd/geosentinel)  
 [PANO](https://github.com/ALW1EZ/PANO)  
+[PenReader](https://github.com/nedwalsch/penreader) - open-source demo that guesses handwriting from the way the pen moves in a video. Runs in the browser, nothing is uploaded ([try it](https://maxintel.org/penreader/))  
 
 -----------
 
