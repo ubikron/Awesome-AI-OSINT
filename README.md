@@ -90,6 +90,8 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [OmniForge Launch Audit MCP](https://github.com/zColdWater/mcp-launch-audit) — Read-only MIT MCP server for passive web surface, SPF/DKIM/DMARC/DNSBL email DNS, direct IANA RDAP domain, and USPTO trademark OSINT checks.
 [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) — Read-only MIT local MCP server (`npx -y @sophon-llc/sophon-mcp`) for offline PDF redaction-leak and metadata provenance inspection (unstripped text under black boxes, uncompressed metadata, incremental-save history).
 
+[Have I Been Ransomed? MCP](https://haveibeenransom.com/howmcp) - Hosted, read-only MCP server. Checks one authorized email or domain per search against ransomware and breach data, and returns match counts with up to 10 related sources. Needs a paid plan (Professional or above).
+
 -----------
 
 ## Tools
