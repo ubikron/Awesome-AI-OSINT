@@ -184,6 +184,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 [DeepWare](https://deepware.ai/)  
 [wedetect.ai](https://wedetect.ai/ai-or-not) - free, no-login AI image detector; probability, not a yes/no; image deleted after analysis  
 [isthisaigenerated.app](https://isthisaigenerated.app/site/ai-image-detector/) - free browser-based image, sampled-video, text and document checker; every result is a warning signal with published limits, not proof of origin    
+[SocialMedia GPTHalf](https://github.com/yuzhang-zhong/socialmedia-gpthalf) - open-source CLI and agent skill for social posts; reports C2PA provenance, writing patterns and likely reader reactions separately instead of one "% AI" score  
 [CheckThatPhoto](https://checkthatphoto.com/)
 
 
