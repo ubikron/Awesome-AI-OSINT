@@ -64,7 +64,7 @@ A list of articles, videos, and tools related to the use of AI for OSINT.
 
 
 [Claude OSINT Investigator: Claude code template](https://github.com/danielrosehill/Claude-OSINT-Investigator)
-[Business Verification (Claude plugin)](https://fuelmyagent.com/plugins/business-verification) - open-source plugin that checks contractor licenses in 16 US states, company registries and the UK sanctions list; lookups are billed through Apify  
+[Business Verification (Claude plugin)](https://fuelmyagent.com/plugins/business-verification) - open-source plugin that checks contractor licenses in 15 US states, company registries and the UK sanctions list; lookups are billed through Apify  
 
 
 ### OpenClaw
